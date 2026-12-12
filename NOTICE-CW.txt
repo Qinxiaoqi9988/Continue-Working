@@ -1,0 +1,16 @@
+Continue Working 3.0.0 · Windows x64 · 2026-12-12
+
+本程序由 Cockpit Tools v1.5.10 的公开源码修改、重新编译，原作者为 jlcodes99 及项目贡献者。此版本独立运行，由本地自行构建。原作者与各平台均未为该版本背书。
+
+原项目 https://github.com/jlcodes99/cockpit-tools
+改编基线 https://github.com/jlcodes99/cockpit-tools/tree/v1.5.10
+上游授权 https://github.com/jlcodes99/cockpit-tools/blob/v1.5.10/README.md#许可证
+本衍生版本中适用的原作与修改部分均按 CC BY-NC-SA 4.0（署名、非商业性使用、相同方式共享）提供。
+许可全文 https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans
+保留作者署名、来源、修改说明及相同协议。仅限非商业用途，商业授权请联系原作者。各依赖、第三方图标、商标和资源按各自权利及许可使用，随附声明见 licenses 和对应源码。
+
+本次修改包括应用名称、图标、应用标识符、命令行工具、独立数据路径、默认监听端口、启动行为、中文提示及侧栏标题。关闭上游自动升级和远端推广配置，使用本地说明。保留上游的主要布局、账号管理、多实例、额度、会话等模块以及相应来源说明。保留的项目内部模块名、兼容格式与文档中的上游名称仅供识别。
+
+这是个人非商业构建，没有上游签名或服务保证。管理账号前请自行核实平台规则，确认拥有使用权限。
+
+公开构建另行移除上游内置的 Google OAuth、GitHub OAuth 和 Windsurf Firebase 客户端配置。相关方式需要使用者自行提供获授权的配置。公开下载以本项目 GitHub Releases 内的文件及校验值为准。
