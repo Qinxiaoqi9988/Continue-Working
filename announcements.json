@@ -41,7 +41,7 @@
     "enabled": true,
     "entryVisible": true,
     "title": "专属中转站",
-    "subtitle": "为 Cockpit Tools 用户提供的合作 API 中转服务，可一键保存并启用到 Codex。",
+    "subtitle": "可在 Codex 中保存并启用的 API 中转服务。",
     "targetVersions": ">=0.25.2",
     "targetLanguages": [
       "*"
@@ -51,15 +51,15 @@
     "locales": {
       "zh-CN": {
         "title": "专属中转站",
-        "subtitle": "为 Cockpit Tools 用户提供的合作 API 中转服务，可一键保存并启用到 Codex。"
+        "subtitle": "可在 Codex 中保存并启用的 API 中转服务。"
       },
       "en": {
         "title": "Exclusive Relay",
-        "subtitle": "A partnered API relay service for Cockpit Tools users that can be saved and enabled in Codex."
+        "subtitle": "An API relay service you can save and enable in Codex."
       },
       "en-US": {
         "title": "Exclusive Relay",
-        "subtitle": "A partnered API relay service for Cockpit Tools users that can be saved and enabled in Codex."
+        "subtitle": "An API relay service you can save and enable in Codex."
       }
     },
     "sponsors": [

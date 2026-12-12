@@ -1,6 +1,6 @@
 # Continue Working 3.0.0 构建记录
 
-基于 jlcodes99/cockpit-tools 的 v1.5.10 标签，使用其 React、Vite、Tauri 2、Rust 桌面程序和命令行工具，实际改编并编译。保留原项目文档便于核对来源。原作安装器、更新地址、CI 与其他平台分发方法不适用于此 Windows 构建。授权及改动见 NOTICE-CW.txt。
+Continue Working 使用 React、Vite、Tauri 2 和 Rust 构建 Windows 桌面程序及配套命令行工具。详见[署名与修改声明](NOTICE-CW.txt)。
 
 ## Windows x64 本地构建
 
@@ -30,14 +30,14 @@ foreach ($entry in $spec.bundle.resources.PSObject.Properties) {
   [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($target)) | Out-Null
   Copy-Item -LiteralPath (Join-Path 'src-tauri' $entry.Name) -Destination $target
 }
-Copy-Item -LiteralPath 'NOTICE-CW.txt','BUILD-CW.md','使用说明.md' -Destination $dest
+Copy-Item -LiteralPath 'LICENSE','NOTICE-CW.txt','BUILD-CW.md','使用说明.md' -Destination $dest
 ```
 
-本机的 Cargo 构建使用已缓存并锁定的依赖及 --offline。程序使用上游的 ci 配置，关闭调试断言，不做优化，不含开发服务器。入口页面和静态资源由 Tauri 嵌入可执行文件。便携包未签名。构建过程有上游未使用项等编译警告。未进行全量测试、第三方平台实号认证、软件安全审计或签名认证。
+本机的 Cargo 构建使用已缓存并锁定的依赖及 --offline。程序使用工作区的 ci 配置，关闭调试断言，不做优化，不含开发服务器。入口页面和静态资源由 Tauri 嵌入可执行文件。便携包未签名。构建时可能出现未使用项等编译警告。未进行全量测试、第三方平台实号认证、软件安全审计或签名认证。
 
 ## 平台配置
 
-公开版移除了上游内置的第三方客户端凭据。需要这些入口的开发者须自行取得平台授权，确认登录回调地址和权限符合其应用配置。未配置时相关流程会返回配置提示。Codex 和其他平台不需要下表中的设置。
+公开版不包含下列第三方客户端凭据。需要这些入口的开发者须自行取得平台授权，确认登录回调地址和权限符合其应用配置。未配置时相关流程会返回配置提示。Codex 和其他平台不需要下表中的设置。
 
 | 登录路径 | 程序启动时读取的环境变量 |
 | --- | --- |
@@ -52,4 +52,4 @@ Copy-Item -LiteralPath 'NOTICE-CW.txt','BUILD-CW.md','使用说明.md' -Destinat
 
 - 主程序标识为 com.continueworking.desktop，独立命令行程序为 cw-cli-bundled.exe。
 - 主数据目录为 .continue_working，可由 CONTINUE_WORKING_DATA_DIR 指定。命令行服务默认在本机回环地址 127.0.0.1 的 29638 端口启动。客户端连接由当前数据目录中的服务信息定位。
-- 源码压缩包保留构建源文件、锁文件、上游文档及资源，省略 .github、.vscode、Casks、编译缓存和用户数据。原项目的部分脚本和测试仍使用原工程名，以上述命令构建。
+- 源码压缩包包含构建源文件、依赖锁文件、文档和资源，不包含编译缓存或用户数据。

@@ -4,4 +4,4 @@
 
 开发请参考 [BUILD-CW.md](BUILD-CW.md)，从 main 新建分支并将变更限制在当前问题。请说明修改影响范围、验证方法和未覆盖的情况，尤其要检查账号或实例之间的数据隔离。请勿提交真实账号、备份、日志或本机配置。
 
-本仓库是 Cockpit Tools v1.5.10 的衍生项目。请保留 [来源与修改声明](NOTICE-CW.txt)，并确认提交内容可在 [CC BY-NC-SA 4.0](LICENSE) 下分发。
+请保留[署名与修改声明](NOTICE-CW.txt)，并确认提交内容可在 [CC BY-NC-SA 4.0](LICENSE) 下分发。

@@ -1,6 +1,6 @@
-# Cockpit Tools
+# Continue Working
 
-Cockpit Tools manages local accounts and provider connections for supported AI developer tools.
+Continue Working manages local accounts and provider connections for supported AI developer tools.
 
 ## Language
 
